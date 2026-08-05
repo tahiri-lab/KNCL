@@ -1,9 +1,9 @@
 # *k*-NCL
 ***k*-Nearest Common Leaves: overlapping phylogenetic tree completion**
-<!--
-> The results of this work are currently in the process of being published.
->
-> Koshkarov, A. & Tahiri, N. (2025). *k*-Nearest Common Leaves algorithm for phylogenetic tree completion and comparison (in progress). -->
+
+If you use this repository or its methods in your research, please cite the following work:
+
+> Koshkarov, A., & Tahiri, N. (2026). *k*-Nearest Common Leaves Algorithm for Phylogenetic Tree Completion. In *Comparative Genomics* (pp. 265–282). Springer, Cham. [https://doi.org/10.1007/978-3-032-26891-4_13](https://doi.org/10.1007/978-3-032-26891-4_13)
 
 #### Description :bookmark_tabs:
 `kncl.py` is a Python script designed to complete 2 phylogenetic trees defined on different but mutually overlapping sets of taxa on the union of their taxa sets. The script processes trees in Newick format by pairwise comparing them. It outputs the completed versions of these trees.
