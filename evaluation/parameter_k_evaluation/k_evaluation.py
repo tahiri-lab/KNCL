@@ -163,8 +163,8 @@ def _evaluate_pair_worker(args):
         k_values = {
             '$k=2$': 2,
             '$k=3$': 3,
-            '$k=\\lfloor\\sqrt{N_{cl}}\\rfloor$': int(round(math.sqrt(N_cl))),
-            '$k=\\lfloor\\frac{N_{cl} + 2}{2}\\rfloor$': int(round((2 + N_cl) / 2)),
+            '$k=\\lfloor\\sqrt{N_{cl}}\\rfloor$': math.floor(math.sqrt(N_cl)),
+            '$k=\\lfloor\\frac{N_{cl} + 2}{2}\\rfloor$': math.floor((N_cl + 2) / 2),
             '$k=N_{cl}-1$': N_cl - 1,
             '$k=N_{cl}$': N_cl,
         }
@@ -172,7 +172,7 @@ def _evaluate_pair_worker(args):
         k_values = {lab: k for lab, k in k_values.items() if 2 <= k <= N_cl}
 
         # Evaluate in an order that tends to tighten a BSD bound quickly.
-        sqrtk = int(round(math.sqrt(N_cl)))
+        sqrtk = math.floor(math.sqrt(N_cl))
 
         def sort_key(item):
             lab, kval = item
